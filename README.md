@@ -7,16 +7,16 @@ EduMate is an AI-integrated desktop application that transforms static education
 
 Key Features:
 -------------
-- Multi-format Input: Accepts PDFs, audio files, videos, and plain text.
-- AI Content Transformation: Uses advanced LLMs (e.g., Qwen, GPT) and ML models to extract key concepts.
+- Multi-format Input: Supports PDFs, audio recordings, videos, and plain text.
+- AI-powered Content Processing: Leverages advanced LLMs (such as Qwen and GPT) and machine learning models to identify and extract important concepts.
 - Output Modules:
-  - QuizGenie: Auto-generates quizzes from content.
-  - NotesMaker: Extracts concise notes.
-  - AISummarizer: Summarizes input text using LLMs.
-  - Gamified Learning: CodeBlocks, CodeQuest, WordScape, etc.
-- Personalization: Adapts content to learner preferences and levels.
-- Real-time Generation: On-demand content transformation.
-- Scalable & Extensible: Built to support large content volumes and multiple domains.
+  - QuizGenie: Automatically creates quizzes based on the provided content.
+  - NotesMaker: Generates short, structured notes highlighting key information.
+  - AISummarizer: Produces concise summaries of input content using LLMs.
+  - Gamified Learning: Offers interactive learning experiences through CodeBlocks, CodeQuest, WordScape, and other modules.
+- Personalized Learning: Tailors learning materials according to individual preferences and knowledge levels.
+- On-demand Content Generation: Transforms learning materials into different formats whenever required.
+- Scalability and Extensibility: Designed to handle large volumes of content and accommodate multiple learning domains.
 
 Tech Stack:
 -----------
